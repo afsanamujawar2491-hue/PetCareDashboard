@@ -22,7 +22,7 @@ public class SecurityConfig {
 
     public SecurityConfig(
             JwtAuthenticationFilter jwtFilter,
-            @Value("${app.frontend.origins:http://localhost:5173}") String frontendOrigins) {
+           @Value("${FRONTEND_ORIGINS:http://localhost:5173}") String frontendOrigins) {
         this.jwtFilter = jwtFilter;
         this.frontendOrigins = frontendOrigins;
     }
